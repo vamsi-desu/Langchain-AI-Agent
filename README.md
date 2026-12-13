@@ -1,4 +1,4 @@
-# LangChain MCP AI Agent
+# LangChain AI Agent
 
 A LangChain-based AI assistant that combines **LLM integration, RAG, MCP tools, GitHub, Gmail, guardrails, QA testing, Streamlit UI, and LCEL chains** into a single application.
 
